@@ -6,6 +6,8 @@
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.Grinv%2Fsteam--games--mcp-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Grinv/steam-games-mcp&version=latest)
 [![steam-games-mcp MCP server](https://glama.ai/mcp/servers/Grinv/steam-games-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Grinv/steam-games-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-grinv-steam-games-mcp-f3cbb530/badge.svg)](https://www.tensorblock.co/mcp/servers/github-grinv-steam-games-mcp-f3cbb530)
+
 An [MCP](https://modelcontextprotocol.io) server for **Steam**: search games and
 read store details, prices, reviews, discounts and news (no key), plus player
 profiles, libraries and achievements via the official **Steam Web API** (free key).
